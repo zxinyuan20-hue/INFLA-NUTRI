@@ -1,0 +1,33 @@
+{
+  "study_version": "3.0",
+  "development_cohort": "Pooled MIMIC-III and MIMIC-IV cohort",
+  "development_n": 6558,
+  "input_window": "First 48 hours of ICU admission; harmonized analysis-ready input",
+  "required_indicators": ["NLR", "SIRI", "LAR", "BAR", "NPAR"],
+  "standardization": {
+    "rule": "(value - development_mean) / development_sd_ddof0",
+    "parameters": {
+      "NLR": {"development_mean": 17.13416998587481, "development_sd_ddof0": 18.59314481357975},
+      "SIRI": {"development_mean": 12.670637888175408, "development_sd_ddof0": 23.034580609480873},
+      "LAR": {"development_mean": 0.10441463044196252, "development_sd_ddof0": 0.10558590224787259},
+      "BAR": {"development_mean": 13.289098904759104, "development_sd_ddof0": 11.450681635627666},
+      "NPAR": {"development_mean": 2.9565279781036065, "development_sd_ddof0": 0.9069380161988041}
+    }
+  },
+  "scores": {
+    "INFLA-score": {
+      "interpretation": "Higher values indicate higher inflammatory burden.",
+      "weights": {"NLR": 0.5340560692649203, "SIRI": 0.4659439307350795}
+    },
+    "NUTRI-score": {
+      "interpretation": "Higher values indicate better nutritional-metabolic status.",
+      "weights": {"LAR": -0.7948203624602883, "BAR": -0.1851830677632489, "NPAR": 0.0199965697764627}
+    }
+  },
+  "cutpoints": {
+    "INFLA-score": -0.20042540003525738,
+    "NUTRI-score": -0.3541199987916069
+  },
+  "phenotype_reference": "LI-HN",
+  "locking_rule": "All constants were estimated in development only and must not be refitted in validation cohorts."
+}

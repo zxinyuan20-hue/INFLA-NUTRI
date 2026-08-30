@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated Critical Care Medicine article."
+title: "Dual-axis inflammatory-nutritional phenotyping in sepsis"
+type: software
+authors:
+  - family-names: "[TO BE INSERTED]"
+    given-names: "[TO BE INSERTED]"
+version: "3.0"
+date-released: "2026-08-30"
+url: "[GITHUB REPOSITORY URL TO BE INSERTED]"

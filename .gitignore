@@ -1,0 +1,15 @@
+# Data and generated analysis products
+data/*.csv
+!data/example_input_synthetic.csv
+outputs/
+
+# Python environments and cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
