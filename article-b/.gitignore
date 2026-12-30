@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+.venv/
+*.env
+local.csv
+prepared.csv
+private/
+refit_pipeline/outputs/
+audit_tool/outputs/*
+!audit_tool/outputs/example/
+aggregate_results/outputs/
+simulation_verification/outputs/simulation/*replicates.csv

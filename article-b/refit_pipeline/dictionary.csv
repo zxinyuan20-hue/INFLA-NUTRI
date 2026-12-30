@@ -1,0 +1,11 @@
+position,column,meaning,development,evaluation
+1,role,Source identifier,development,evaluation
+2,age,Age in years,Numeric >=18,Numeric >=18
+3,male,Recorded male indicator,0 or 1,0 or 1
+4,sbp,Minimum systolic blood pressure in mmHg,30 to 250,30 to 250
+5,plt,Minimum platelet count in 10^9/L,1 to 2000,1 to 2000
+6,lac,Peak lactate on source scale,0.1 to 40 or blank,0.1 to 40 or blank
+7,binary,Source-specific binary outcome,Hospital death 0 or 1,Historical field H 0 or 1
+8,period,Evaluation period,Leave blank,early or late
+9,disposition,Hospital discharge category,Leave blank,D for death or A for departure against advice or R for remaining
+10,stratum,Unit exit status among A records,Leave blank,U for unresolved or I for improved within A and blank otherwise

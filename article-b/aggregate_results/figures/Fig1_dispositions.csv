@@ -1,0 +1,4 @@
+disposition,adult_visits,historical_positive,fraction_of_positives,core_visits,death_event,composite_event
+Recorded hospital death (D),433.0,433.0,0.3890386343216532,359,True,True
+Discharge against medical advice (A),664.0,664.0,0.5965858041329739,536,False,True
+Other dispositions (R),2232.0,16.0,0.014375561545372867,1789,False,False

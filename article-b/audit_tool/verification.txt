@@ -1,0 +1,6 @@
+PASS 61 synthetic datasets, three score pairs per dataset
+Pair and count combinations 1017
+Pair-specific assignments enumerated 8328
+Pair-specific quotas checked 1860
+Maximum absolute error 2.22e-16
+PASS optional fields, deterministic resampling and rejection of invalid inputs
