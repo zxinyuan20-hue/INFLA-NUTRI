@@ -1,0 +1,15 @@
+outputs/
+__pycache__/
+*.pyc
+.env*
+.venv/
+*.log
+*.csv
+!synthetic_reference.csv
+*.parquet
+*.zip
+*.json
+*.xlsx
+*.docx
+*.pdf
+private/
